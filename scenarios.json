@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "intent": "Follow up after a job interview",
+    "facts": [
+      "Interview on April 10th for Senior Python Developer",
+      "Interviewer: Ms. Priya Sharma",
+      "Discussed microservices architecture and Django REST framework",
+      "Available to start in 2 weeks"
+    ],
+    "tone": "formal",
+    "reference_email": "Subject: Follow-Up \u2013 Senior Python Developer Interview (April 10)\n\nDear Ms. Sharma,\n\nThank you for taking the time to meet with me on April 10th to discuss the Senior Python Developer position. I genuinely enjoyed our conversation, particularly the deep dive into microservices architecture and Django REST framework.\n\nI remain very enthusiastic about the opportunity. I am available to begin within two weeks of receiving an offer.\n\nI look forward to hearing from you regarding the next steps.\n\nWarm regards,\n[Your Name]"
+  },
+  {
+    "id": 2,
+    "intent": "Request proposal details from a vendor",
+    "facts": [
+      "Vendor: TechSolutions Pvt Ltd",
+      "Cloud migration of 50 servers",
+      "Proposal deadline: April 30th",
+      "Budget: Rs 15-20 lakhs"
+    ],
+    "tone": "formal",
+    "reference_email": "Subject: Request for Proposal \u2013 Cloud Migration Project\n\nDear TechSolutions Team,\n\nWe are reaching out to request a detailed proposal for a cloud migration project involving 50 servers. Our budget is Rs 15-20 lakhs. Please submit your proposal by April 30th.\n\nSincerely,\n[Your Name]"
+  },
+  {
+    "id": 3,
+    "intent": "Apologize for missing a client meeting",
+    "facts": [
+      "Meeting: Monday April 14th at 10 AM",
+      "Client: Mr. Rajesh Verma",
+      "Reason: unexpected server outage",
+      "Request reschedule: Wednesday or Thursday"
+    ],
+    "tone": "empathetic",
+    "reference_email": "Subject: Sincere Apologies for Missing Our Meeting\n\nDear Mr. Verma,\n\nI sincerely apologize for missing our scheduled meeting on Monday April 14th at 10 AM. An unexpected server outage required my immediate attention.\n\nCould we reschedule for Wednesday or Thursday this week?\n\nWith sincere apologies,\n[Your Name]"
+  },
+  {
+    "id": 4,
+    "intent": "Send a project status update to a manager",
+    "facts": [
+      "Project: IFCI Financial Dashboard",
+      "Phase 1 backend APIs 90% complete",
+      "Blocker: awaiting database credentials from infra team",
+      "Expected completion: April 22nd if resolved by April 17th"
+    ],
+    "tone": "professional",
+    "reference_email": "Subject: Project Status Update \u2013 IFCI Financial Dashboard\n\nHi [Manager],\n\nPhase 1 of the IFCI Financial Dashboard is 90% complete. We have one blocker: awaiting database credentials from the infra team. If resolved by April 17th, we are on track for April 22nd delivery.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "id": 5,
+    "intent": "Cold outreach to a potential employer",
+    "facts": [
+      "Company: Zepto",
+      "Role: Backend Engineer",
+      "3 years Django and PostgreSQL experience",
+      "Built high-throughput order management system"
+    ],
+    "tone": "confident and casual",
+    "reference_email": "Subject: Backend Engineer Opportunity at Zepto\n\nHi Zepto Team,\n\nI am a backend engineer with 3 years of Django and PostgreSQL experience. I built a high-throughput order management system and would love to explore a Backend Engineer role.\n\nCheers,\n[Your Name]"
+  },
+  {
+    "id": 6,
+    "intent": "Request a deadline extension on an assignment",
+    "facts": [
+      "Assignment: AI Engineer Assessment",
+      "Original deadline: April 15th",
+      "Reason: family medical emergency",
+      "Requesting extension to April 18th"
+    ],
+    "tone": "humble and formal",
+    "reference_email": "Subject: Request for Deadline Extension \u2013 AI Engineer Assessment\n\nDear Hiring Team,\n\nI respectfully request a three-day extension on the AI Engineer Assessment (due April 15th) to April 18th due to a family medical emergency.\n\nRespectfully,\n[Your Name]"
+  },
+  {
+    "id": 7,
+    "intent": "Invite a colleague to co-present at a conference",
+    "facts": [
+      "Conference: PyConf India 2025",
+      "Topic: Scalable APIs with Django and FastAPI",
+      "Date: June 20th",
+      "Colleague: Arjun Mehta"
+    ],
+    "tone": "friendly and enthusiastic",
+    "reference_email": "Subject: Co-Present at PyConf India 2025!\n\nHey Arjun!\n\nI am planning a talk at PyConf India 2025 on June 20th about Scalable APIs with Django and FastAPI \u2014 would you like to co-present?\n\nCheers,\n[Your Name]"
+  },
+  {
+    "id": 8,
+    "intent": "Escalate a critical production bug",
+    "facts": [
+      "Payment gateway 500 errors since 2 AM IST",
+      "1200 customers affected",
+      "Revenue loss: Rs 3 lakh/hour",
+      "RCA: third-party API certificate expiry"
+    ],
+    "tone": "urgent",
+    "reference_email": "Subject: URGENT: Payment Gateway Down \u2013 Immediate Action Required\n\nHi [Lead],\n\nCRITICAL: Payment gateway has been down since 2 AM IST. 1200 customers affected, Rs 3 lakh/hour revenue loss. RCA points to certificate expiry. Need immediate action.\n\n[Your Name]"
+  },
+  {
+    "id": 9,
+    "intent": "Thank a mentor for career guidance",
+    "facts": [
+      "Mentor: Dr. Anita Joshi",
+      "Guidance: interview prep and resume review",
+      "Outcome: received job offer from top startup",
+      "Mentorship: 3 months"
+    ],
+    "tone": "warm and grateful",
+    "reference_email": "Subject: Thank You, Dr. Joshi\n\nDear Dr. Joshi,\n\nI received a job offer from a top startup and your 3 months of interview prep and resume review made all the difference. I am deeply grateful.\n\nWith gratitude,\n[Your Name]"
+  },
+  {
+    "id": 10,
+    "intent": "Negotiate a salary offer",
+    "facts": [
+      "Offered: Rs 12 LPA",
+      "Expected: Rs 15 LPA",
+      "4 years experience and competing offer",
+      "Position: Senior Full-Stack Developer"
+    ],
+    "tone": "confident and professional",
+    "reference_email": "Subject: Salary Discussion \u2013 Senior Full-Stack Developer Offer\n\nDear HR,\n\nThank you for the offer of Rs 12 LPA. Given my 4 years of experience and a competing offer, I was hoping we could reach Rs 15 LPA.\n\nBest regards,\n[Your Name]"
+  }
+]

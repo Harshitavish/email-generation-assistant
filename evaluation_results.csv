@@ -1,0 +1,152 @@
+scenario_id,intent,tone,modelA_generated_email,modelA_fact_recall,modelA_tone_alignment,modelA_professional_quality,modelA_avg_score,modelB_generated_email,modelB_fact_recall,modelB_tone_alignment,modelB_professional_quality,modelB_avg_score
+1,Follow up after a job interview,formal,"Subject: Follow up after a job interview
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Follow up after a job interview. Key facts: Interview on April 10th for Senior Python Developer Interviewer: Ms. Priya Sharma Discussed microservices architecture and Django REST framework Available to start in 2 weeks. The desired tone is: formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.847,0.816,"Subject: Follow up after a job interview
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Follow up after a job interview. Key facts: Interview on April 10th for Senior Python Developer Interviewer: Ms. Priya Sharma Discussed microservices architecture and Django REST framework Available to start in 2 weeks. The desired tone is: formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.847,0.816
+2,Request proposal details from a vendor,formal,"Subject: Request proposal details from a vendor
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Request proposal details from a vendor. Key facts: Vendor: TechSolutions Pvt Ltd Cloud migration of 50 servers Proposal deadline: April 30th Budget: Rs 15-20 lakhs. The desired tone is: formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.83,0.81,"Subject: Request proposal details from a vendor
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Request proposal details from a vendor. Key facts: Vendor: TechSolutions Pvt Ltd Cloud migration of 50 servers Proposal deadline: April 30th Budget: Rs 15-20 lakhs. The desired tone is: formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.83,0.81
+3,Apologize for missing a client meeting,empathetic,"Subject: Apologize for missing a client meeting
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Apologize for missing a client meeting. Key facts: Meeting: Monday April 14th at 10 AM Client: Mr. Rajesh Verma Reason: unexpected server outage Request reschedule: Wednesday or Thursday. The desired tone is: empathetic.
+
+Best regards,
+[Your Name]",1.0,0.5,0.847,0.782,"Subject: Apologize for missing a client meeting
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Apologize for missing a client meeting. Key facts: Meeting: Monday April 14th at 10 AM Client: Mr. Rajesh Verma Reason: unexpected server outage Request reschedule: Wednesday or Thursday. The desired tone is: empathetic.
+
+Best regards,
+[Your Name]",1.0,0.5,0.847,0.782
+4,Send a project status update to a manager,professional,"Subject: Send a project status update to a manager
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Send a project status update to a manager. Key facts: Project: IFCI Financial Dashboard Phase 1 backend APIs 90% complete Blocker: awaiting database credentials from infra team Expected completion: April 22nd if resolved by April 17th. The desired tone is: professional.
+
+Best regards,
+[Your Name]",1.0,0.7,0.83,0.843,"Subject: Send a project status update to a manager
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Send a project status update to a manager. Key facts: Project: IFCI Financial Dashboard Phase 1 backend APIs 90% complete Blocker: awaiting database credentials from infra team Expected completion: April 22nd if resolved by April 17th. The desired tone is: professional.
+
+Best regards,
+[Your Name]",1.0,0.7,0.83,0.843
+5,Cold outreach to a potential employer,confident and casual,"Subject: Cold outreach to a potential employer
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Cold outreach to a potential employer. Key facts: Company: Zepto Role: Backend Engineer 3 years Django and PostgreSQL experience Built high-throughput order management system. The desired tone is: confident and casual.
+
+Best regards,
+[Your Name]",1.0,0.7,0.83,0.843,"Subject: Cold outreach to a potential employer
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Cold outreach to a potential employer. Key facts: Company: Zepto Role: Backend Engineer 3 years Django and PostgreSQL experience Built high-throughput order management system. The desired tone is: confident and casual.
+
+Best regards,
+[Your Name]",1.0,0.7,0.83,0.843
+6,Request a deadline extension on an assignment,humble and formal,"Subject: Request a deadline extension on an assignment
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Request a deadline extension on an assignment. Key facts: Assignment: AI Engineer Assessment Original deadline: April 15th Reason: family medical emergency Requesting extension to April 18th. The desired tone is: humble and formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.83,0.81,"Subject: Request a deadline extension on an assignment
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Request a deadline extension on an assignment. Key facts: Assignment: AI Engineer Assessment Original deadline: April 15th Reason: family medical emergency Requesting extension to April 18th. The desired tone is: humble and formal.
+
+Best regards,
+[Your Name]",1.0,0.6,0.83,0.81
+7,Invite a colleague to co-present at a conference,friendly and enthusiastic,"Subject: Invite a colleague to co-present at a conference
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Invite a colleague to co-present at a conference. Key facts: Conference: PyConf India 2025 Topic: Scalable APIs with Django and FastAPI Date: June 20th Colleague: Arjun Mehta. The desired tone is: friendly and enthusiastic.
+
+Best regards,
+[Your Name]",1.0,0.5,0.83,0.777,"Subject: Invite a colleague to co-present at a conference
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Invite a colleague to co-present at a conference. Key facts: Conference: PyConf India 2025 Topic: Scalable APIs with Django and FastAPI Date: June 20th Colleague: Arjun Mehta. The desired tone is: friendly and enthusiastic.
+
+Best regards,
+[Your Name]",1.0,0.5,0.83,0.777
+8,Escalate a critical production bug,urgent,"Subject: Escalate a critical production bug
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Escalate a critical production bug. Key facts: Payment gateway 500 errors since 2 AM IST 1200 customers affected Revenue loss: Rs 3 lakh/hour RCA: third-party API certificate expiry. The desired tone is: urgent.
+
+Best regards,
+[Your Name]",1.0,0.8,0.83,0.877,"Subject: Escalate a critical production bug
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Escalate a critical production bug. Key facts: Payment gateway 500 errors since 2 AM IST 1200 customers affected Revenue loss: Rs 3 lakh/hour RCA: third-party API certificate expiry. The desired tone is: urgent.
+
+Best regards,
+[Your Name]",1.0,0.8,0.83,0.877
+9,Thank a mentor for career guidance,warm and grateful,"Subject: Thank a mentor for career guidance
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Thank a mentor for career guidance. Key facts: Mentor: Dr. Anita Joshi Guidance: interview prep and resume review Outcome: received job offer from top startup Mentorship: 3 months. The desired tone is: warm and grateful.
+
+Best regards,
+[Your Name]",1.0,0.6,0.805,0.802,"Subject: Thank a mentor for career guidance
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Thank a mentor for career guidance. Key facts: Mentor: Dr. Anita Joshi Guidance: interview prep and resume review Outcome: received job offer from top startup Mentorship: 3 months. The desired tone is: warm and grateful.
+
+Best regards,
+[Your Name]",1.0,0.6,0.805,0.802
+10,Negotiate a salary offer,confident and professional,"Subject: Negotiate a salary offer
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Negotiate a salary offer. Key facts: Offered: Rs 12 LPA Expected: Rs 15 LPA 4 years experience and competing offer Position: Senior Full-Stack Developer. The desired tone is: confident and professional.
+
+Best regards,
+[Your Name]",1.0,0.7,0.78,0.827,"Subject: Negotiate a salary offer
+
+Dear [Name],
+
+This email is generated in offline fallback mode because the LLM API quota was exceeded. The intent is: Negotiate a salary offer. Key facts: Offered: Rs 12 LPA Expected: Rs 15 LPA 4 years experience and competing offer Position: Senior Full-Stack Developer. The desired tone is: confident and professional.
+
+Best regards,
+[Your Name]",1.0,0.7,0.78,0.827
+AVG,—,—,—,1.0,0.63,0.826,0.819,—,1.0,0.63,0.826,0.819
